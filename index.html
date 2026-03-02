@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca CEP por Endereço</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Localizador de CEP</h1>
+        <form id="cepForm">
+            <div class="input-group">
+                <label>Estado (UF)</label>
+                <input type="text" id="uf" placeholder="Ex: SP" maxlength="2" required>
+            </div>
+            <div class="input-group">
+                <label>Cidade</label>
+                <input type="text" id="cidade" placeholder="Ex: São Paulo" minlength="3" required>
+            </div>
+            <div class="input-group">
+                <label>Logradouro (Rua/Av)</label>
+                <input type="text" id="rua" placeholder="Ex: Avenida Paulista" minlength="3" required>
+            </div>
+            <button type="submit">Buscar CEP</button>
+        </form>
+
+        <div id="resultado" class="hidden">
+            <h3>Resultados encontrados:</h3>
+            <ul id="listaCeps"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
